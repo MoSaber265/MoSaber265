@@ -1,68 +1,111 @@
 # Hi, I'm Mohamed Saber 👋
 
-### Aspiring Data Analyst | Python | SQL | Excel | Power BI
+### Aspiring Data Analyst | IT & Computer Science Student
 
-I'm an IT & Computer Science student passionate about Data Analytics and Business Intelligence. I enjoy exploring datasets, uncovering patterns, and transforming raw data into meaningful insights that support better business decisions.
+**Turning Data into Insights & Decisions.**
+
+I’m an IT & Computer Science student passionate about Data Analysis, problem-solving, and transforming raw data into meaningful insights.
+
+I enjoy working with data, discovering patterns, building analytical solutions, and learning how technology can support better decisions.
 
 ---
 
-## About Me
+## 🚀 About Me
 
 - 🎓 IT & Computer Science Student at Sinai University.
-- 📊 Interested in Data Analytics, Business Intelligence, and Data-Driven Decision Making.
-- 🔍 Practicing Data Cleaning, Exploratory Data Analysis, and Data Visualization.
-- 💡 Applying analytical skills to real-world business problems through hands-on projects.
+- 📊 Aspiring Data Analyst passionate about extracting insights from data.
+- 💻 Interested in Python, SQL, Statistics, and Business Intelligence.
+- 🧠 Currently strengthening my analytical and technical skills.
+- 🔍 I enjoy learning through practical projects and real-world applications.
 
-## Technical Skills
+---
+
+## 🛠️ Tech Stack & Tools
 
 **Programming & Data Analysis**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-**Database & Spreadsheets**
-
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-
-**Business Intelligence & Visualization**
+**Data Visualization & BI**
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
 
 **Machine Learning**
 
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## Featured Projects
+## 📌 Featured Project
 
-### Retail Sales & Profitability Intelligence
+### 📊 Retail Sales & Profitability Intelligence
 
-An end-to-end analytics project focused on retail sales performance, profitability analysis, discount impact, and business insights.
+An end-to-end data analysis project focused on understanding retail sales performance, profitability, and business trends.
 
-**Tools:** Excel, SQL, Python, Power BI, Scikit-learn
+**Project includes:**
+- Data Cleaning & Exploratory Data Analysis using Python.
+- SQL queries for business analysis.
+- Interactive Power BI dashboard.
+- Profitability prediction using Machine Learning.
+- Business insights and recommendations.
 
-*Project repository coming soon.*
-
----
-
-## Currently Learning
-
-- Advanced SQL & Database Analysis
-- Statistics for Data Analysis
-- Business Intelligence & Data Visualization
-- Machine Learning Fundamentals
+🔗 **[View Project Repository](https://github.com/MoSaber265/Retail-Sales-Profitability-Intelligence)**
 
 ---
 
-## Connect With Me
+## 📚 Currently Learning
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mo-eng)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoSaber265)
+<details>
+<summary><b>Click to explore my learning journey</b></summary>
+
+- Advanced SQL & Database Analysis.
+- Statistics for Data Analysis.
+- Business Intelligence & Power BI.
+- Data Visualization & Storytelling.
+- Machine Learning Fundamentals.
+- Real-world Data Analysis Projects.
+
+</details>
 
 ---
 
-*Turning data into insights, and insights into better decisions.*
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=MoSaber265&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoSaber265&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/mo-eng">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/MoSaber265">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>"Great things are done by a series of small things brought together."</i>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
